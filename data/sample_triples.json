@@ -1,0 +1,36 @@
+{
+  "triples": [
+    {"subject": "Nikola Corporation", "predicate": "HAS_CEO", "object": "Michael Lohscheller", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "FOUNDED_IN", "object": "2015", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "HEADQUARTERED_IN", "object": "Phoenix, Arizona", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "FOCUSES_ON", "object": "Hydrogen Fuel Cell Trucks", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "FOCUSES_ON", "object": "HYLA Hydrogen Refueling", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "FOCUSES_ON", "object": "Autonomous Technologies", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "PARTNERS_WITH", "object": "Voltera Power", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "PLANS_TO_BUILD", "object": "50 HYLA Hydrogen Stations", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "PRODUCED", "object": "63 Tre BEV Trucks", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "DELIVERED", "object": "31 Tre BEV Trucks", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "RECEIVED_ORDERS", "object": "140 Hydrogen FCEV Trucks", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "SOLD_STAKE_TO", "object": "Iveco Group", "source_doc": "doc_20"},
+    {"subject": "Tesla", "predicate": "HAS_MARKET_SHARE", "object": "51.3%", "source_doc": "doc_2"},
+    {"subject": "Tesla", "predicate": "SALES_CHANGE_YOY", "object": "-13.3%", "source_doc": "doc_2"},
+    {"subject": "Tesla", "predicate": "AVERAGE_PRICE", "object": "$52,315", "source_doc": "doc_2"},
+    {"subject": "Ford", "predicate": "EV_SALES_GROWTH_YOY", "object": "86.1%", "source_doc": "doc_2"},
+    {"subject": "Ford", "predicate": "RANKED", "object": "Second Behind Tesla", "source_doc": "doc_2"},
+    {"subject": "Cadillac", "predicate": "EV_SALES_GROWTH_YOY", "object": "499.2%", "source_doc": "doc_2"},
+    {"subject": "Cadillac", "predicate": "DRIVEN_BY", "object": "Lyriq Model", "source_doc": "doc_2"},
+    {"subject": "Mercedes", "predicate": "EV_SALES_GROWTH_YOY", "object": "66.9%", "source_doc": "doc_2"},
+    {"subject": "BMW", "predicate": "EV_SALES_GROWTH_YOY", "object": "62.6%", "source_doc": "doc_2"},
+    {"subject": "US EV Market", "predicate": "MARKET_SHARE_Q1_2024", "object": "7.3%", "source_doc": "doc_2"},
+    {"subject": "US EV Market", "predicate": "AVERAGE_TRANSACTION_PRICE", "object": "$55,167", "source_doc": "doc_2"},
+    {"subject": "US EV Market", "predicate": "LEASING_RATE", "object": "27%", "source_doc": "doc_2"},
+    {"subject": "China", "predicate": "DOMINATES", "object": "Global EV Market", "source_doc": "doc_10"},
+    {"subject": "BloombergNEF", "predicate": "FORECASTS", "object": "722 Million Passenger EVs By 2040", "source_doc": "doc_10"},
+    {"subject": "Citi Research", "predicate": "FORECASTS", "object": "33% Global EV Adoption By 2030", "source_doc": "doc_5"},
+    {"subject": "Nikola Corporation", "predicate": "COMMISSIONED", "object": "4 HYLA Mobile Fuelers", "source_doc": "doc_20"},
+    {"subject": "Nikola Corporation", "predicate": "STARTS_PRODUCTION", "object": "July 2023 FCEV Serial", "source_doc": "doc_20"}
+  ],
+  "stats": {
+    "note": "Sample data for offline testing without OpenAI API"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "multi-hop",
+      "question": "Ai là CEO của Nikola Corporation và công ty này tập trung vào những lĩnh vực nào?",
+      "expected_answer": "Michael Lohscheller; hydrogen fuel cell trucks, HYLA hydrogen refueling, autonomous technologies, North American market",
+      "notes": "Cần nối quan hệ PERSON -> CEO -> COMPANY -> FOCUSES_ON"
+    },
+    {
+      "id": 2,
+      "category": "multi-hop",
+      "question": "Tesla chiếm bao nhiêu phần trăm thị phần EV tại Mỹ trong Q1 2024 và doanh số có tăng hay giảm so với năm trước?",
+      "expected_answer": "51.3% market share; sales down 13.3% year over year",
+      "notes": "GraphRAG nối Tesla -> MARKET_SHARE + SALES_CHANGE"
+    },
+    {
+      "id": 3,
+      "category": "multi-hop",
+      "question": "Nikola đã giao bao nhiêu xe Tre battery electric trong Q1 2023 và sản xuất bao nhiêu chiếc?",
+      "expected_answer": "Produced 63, delivered 31 Tre BEV trucks in Q1 2023",
+      "notes": "Cần truy vết Nikola -> PRODUCT -> METRICS"
+    },
+    {
+      "id": 4,
+      "category": "multi-hop",
+      "question": "Những hãng xe nào đạt tăng trưởng EV trên 50% year-over-year trong Q1 2024 tại Mỹ?",
+      "expected_answer": "BMW, Cadillac, Ford, Hyundai, Kia, Lexus, Mercedes, Rivian, Vinfast",
+      "notes": "Multi-entity relationship từ một document"
+    },
+    {
+      "id": 5,
+      "category": "multi-hop",
+      "question": "Nikola có quan hệ đối tác nào với Voltera Power và mục tiêu bao nhiêu trạm hydrogen?",
+      "expected_answer": "Joint development agreement; up to 50 HYLA hydrogen refueling stations over 5 years",
+      "notes": "PARTNERS_WITH + PLANS_TO_BUILD"
+    },
+    {
+      "id": 6,
+      "category": "comparison",
+      "question": "So sánh tỷ lệ thuê (leasing) EV tại Mỹ Q1 2024 với năm trước?",
+      "expected_answer": "Roughly 27% leased in Q1 2024, more than double from year before",
+      "notes": "Flat RAG có thể nhầm số liệu nếu chunk không đủ ngữ cảnh"
+    },
+    {
+      "id": 7,
+      "category": "multi-hop",
+      "question": "Nikola được thành lập năm nào và trụ sở đặt tại đâu?",
+      "expected_answer": "Founded in 2015, headquartered in Phoenix, Arizona",
+      "notes": "FOUNDED_IN + LOCATED_IN"
+    },
+    {
+      "id": 8,
+      "category": "multi-hop",
+      "question": "Cadillac tăng trưởng bao nhiêu phần trăm doanh số EV trong Q1 2024 nhờ mẫu xe nào?",
+      "expected_answer": "499.2% YoY increase due to Lyriq model sales",
+      "notes": "COMPANY -> PRODUCT -> GROWTH_RATE"
+    },
+    {
+      "id": 9,
+      "category": "multi-hop",
+      "question": "Thị phần EV mới tại Mỹ Q1 2024 là bao nhiêu và có thay đổi thế nào so với Q4 2023?",
+      "expected_answer": "7.3% share in Q1 2024, down from Q4 2023",
+      "notes": "Aggregate market metric"
+    },
+    {
+      "id": 10,
+      "category": "multi-hop",
+      "question": "BloombergNEF dự báo bao nhiêu xe EV passenger trên đường vào năm 2040 trong Economic Transition Scenario?",
+      "expected_answer": "722 million passenger EVs on the road in 2040",
+      "notes": "ORG -> FORECAST -> METRIC"
+    },
+    {
+      "id": 11,
+      "category": "multi-hop",
+      "question": "Nikola đã nhận được bao nhiêu đơn hàng hydrogen fuel cell truck từ bao nhiêu khách hàng?",
+      "expected_answer": "140 hydrogen fuel cell truck orders from 12 end customers",
+      "notes": "ORDER_COUNT relationship"
+    },
+    {
+      "id": 12,
+      "category": "multi-hop",
+      "question": "Ford tăng trưởng doanh số EV bao nhiêu phần trăm trong Q1 2024 và đứng thứ mấy sau Tesla?",
+      "expected_answer": "86.1% YoY increase; second-highest EV sales volume behind Tesla",
+      "notes": "Ranking + growth rate"
+    },
+    {
+      "id": 13,
+      "category": "multi-hop",
+      "question": "Giá trung bình giao dịch (ATP) của xe EV mới tại Mỹ Q1 2024 là bao nhiêu?",
+      "expected_answer": "$55,167 average transaction price",
+      "notes": "Market-level attribute"
+    },
+    {
+      "id": 14,
+      "category": "multi-hop",
+      "question": "Nikola bán stake trong joint venture châu Âu cho ai và nhận được gì?",
+      "expected_answer": "Sold to Iveco Group for $35 million cash and 20.6 million Nikola shares returned",
+      "notes": "DIVESTMENT relationship"
+    },
+    {
+      "id": 15,
+      "category": "multi-hop",
+      "question": "Thị trường EV toàn cầu do Trung Quốc dẫn đầu, những nền kinh tế đang phát triển nào cũng ghi nhận doanh số kỷ lục?",
+      "expected_answer": "Thailand, India, Turkey, Brazil and others",
+      "notes": "REGION -> MARKET_LEADER + EMERGING_MARKETS"
+    },
+    {
+      "id": 16,
+      "category": "multi-hop",
+      "question": "Mercedes tăng trưởng doanh số EV bao nhiêu phần trăm trong Q1 2024?",
+      "expected_answer": "66.9% year-over-year increase",
+      "notes": "Single metric but needs correct entity"
+    },
+    {
+      "id": 17,
+      "category": "multi-hop",
+      "question": "Nikola dự kiến bắt đầu sản xuất hàng loạt hydrogen fuel cell truck khi nào?",
+      "expected_answer": "Serial production beginning July 2023",
+      "notes": "TIMELINE relationship"
+    },
+    {
+      "id": 18,
+      "category": "multi-hop",
+      "question": "Citi Research dự báo thâm nhập BEV toàn cầu đạt bao nhiêu phần trăm vào năm 2030?",
+      "expected_answer": "33% global EV adoption by 2030",
+      "notes": "FORECAST from research org"
+    },
+    {
+      "id": 19,
+      "category": "multi-hop",
+      "question": "BMW tăng trưởng doanh số EV bao nhiêu phần trăm so với Q1 2023?",
+      "expected_answer": "62.6% increase compared to Q1 2023",
+      "notes": "Company-specific growth"
+    },
+    {
+      "id": 20,
+      "category": "multi-hop",
+      "question": "Nikola đã ủy quyền bao nhiêu HYLA hydrogen mobile fueler và đối tác nào hỗ trợ thêm?",
+      "expected_answer": "Four commissioned HYLA mobile fuelers; working with partners for additional",
+      "notes": "INFRASTRUCTURE count"
+    }
+  ]
+}

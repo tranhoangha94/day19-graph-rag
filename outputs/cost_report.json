@@ -1,0 +1,11 @@
+{
+  "extraction": {
+    "phase": "indexing_extraction",
+    "documents_processed": 5,
+    "total_tokens": 8700,
+    "prompt_tokens": 5477,
+    "completion_tokens": 3223,
+    "elapsed_seconds": 43.95,
+    "triples_extracted": 88
+  }
+}

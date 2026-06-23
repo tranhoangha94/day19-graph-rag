@@ -1,0 +1,539 @@
+{
+  "triples": [
+    {
+      "subject": "United States",
+      "predicate": "HAS_ELECTRIC_VEHICLE_MARKET_GROWTH",
+      "object": "315,000 Vehicles Sold Annually From 2018 To 2020",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "2010",
+      "predicate": "HAS_ELECTRIC_VEHICLE_COUNT",
+      "object": "A Few Thousand Vehicles",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "2020",
+      "predicate": "HAS_ELECTRIC_SHARE_OF_NEW_VEHICLE_SALES",
+      "object": "2.4%",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "2019",
+      "predicate": "HAS_ELECTRIC_SHARE_OF_NEW_VEHICLE_SALES",
+      "object": "2%",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "States with ZEV regulations",
+      "predicate": "HAS_NEW_ELECTRIC_VEHICLE_SHARE",
+      "object": "5%",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "States without ZEV regulations",
+      "predicate": "HAS_AVERAGE_ELECTRIC_VEHICLE_SHARE",
+      "object": "1.3%",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "States with ZEV regulations",
+      "predicate": "RESPONSIBLE_FOR_ELECTRIC_VEHICLE_SALES",
+      "object": "two-thirds of 2020 U.S. electric vehicle sales",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "Metropolitan areas with the greatest electric vehicle uptake in 2020",
+      "predicate": "HAVE_PROMOTION_ACTIONS",
+      "object": "Strong Mix Of State, City, And Utility Promotion Actions",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "Top 11 metropolitan areas with the highest uptake",
+      "predicate": "HAVE_CONSUMER_INCENTIVES",
+      "object": "Ranging From $1,500 To More Than $5,500",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "200 Most Populous Metropolitan Areas",
+      "predicate": "HAVE_PUBLIC_CHARGERS_PER_MILLION_POPULATION",
+      "object": "935 Public Chargers",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "Ten areas with the highest uptake",
+      "predicate": "HAVE_WORKPLACE_CHARGERS_PER_MILLION_POPULATION",
+      "object": "430 Workplace Chargers",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "U.S. population",
+      "predicate": "LIVES_IN_AREA_WITH_PUBLIC_CHARGING_AVAILABILITY",
+      "object": "20% Of The Public Charging Availability In Those Top-Ten Markets",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "U.S. population",
+      "predicate": "LIVES_IN_AREA_WITH_WORKPLACE_CHARGING_AVAILABILITY",
+      "object": "Less Than 10% Of This Leading Benchmark",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "Bloomberg",
+      "predicate": "DELIVERS",
+      "object": "Business And Financial Information",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Bloomberg",
+      "predicate": "DELIVERS",
+      "object": "News",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Bloomberg",
+      "predicate": "DELIVERS",
+      "object": "Insight",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Electric Vehicle Outlook",
+      "predicate": "IS_PUBLICATION",
+      "object": "Annual Long-Term Publication",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Electric Vehicle Outlook",
+      "predicate": "LOOKS_AT",
+      "object": "How Electrification, Shared Mobility, Autonomous Driving And Other Factors Will Impact Road Transport",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Electric Vehicle Outlook",
+      "predicate": "DRAWS_ON",
+      "object": "Team Of Specialists",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Electric vehicle markets",
+      "predicate": "ARE_LOCATED_IN",
+      "object": "The World",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Sales of EVs",
+      "predicate": "CONTINUE_TO_RISE",
+      "object": "Globally",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "China",
+      "predicate": "DOMINATES",
+      "object": "global EV market",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Sales",
+      "predicate": "ARE_RISING",
+      "object": "Quickly Elsewhere",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "EVs of all types",
+      "predicate": "ARE_DISPLACING",
+      "object": "1.7 Million Barrels Per Day Of Oil Usage",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "EVs of all types",
+      "predicate": "EQUIVALENT_TO",
+      "object": "About 3% Of Total Road Fuel Demand",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Battery demand",
+      "predicate": "IS_RISING",
+      "object": "Quickly",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Manufacturing of battery cells",
+      "predicate": "IS_CONCENTRATED_IN",
+      "object": "China",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "REPORTED_REVENUE",
+      "object": "$26.0 Billion",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "REVENUE_INCREASED_BY",
+      "object": "18%",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "REVENUE_INCREASED_BY",
+      "object": "262%",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "GAAP_EARNINGS_PER_DILUTED_SHARE",
+      "object": "$5.98",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "GAAP_EARNINGS_INCREASED_BY",
+      "object": "21%",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "NON_GAAP_EARNINGS_PER_DILUTED_SHARE",
+      "object": "$6.12",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "NON_GAAP_EARNINGS_INCREASED_BY",
+      "object": "19%",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Jensen Huang",
+      "predicate": "IS_FOUNDER_OF",
+      "object": "Nvidia",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Jensen Huang",
+      "predicate": "IS_CEO_OF",
+      "object": "Nvidia",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "ANNOUNCED_STOCK_SPLIT",
+      "object": "Ten-For-One",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "INCREASED_CASH_DIVIDEND",
+      "object": "150%",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "CASH_DIVIDEND_PER_SHARE",
+      "object": "$0.10",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "CASH_DIVIDEND_PAID_ON",
+      "object": "June 28, 2024",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "CONDUCTED_CONFERENCE_CALL_ON",
+      "object": "2 p.m. Pacific time",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "CONFERENCE_CALL_DATE",
+      "object": "Today",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Nvidia",
+      "predicate": "OUTLOOK_FOR_Q2_FISCAL_2025",
+      "object": "As Follows",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Polestar Automotive Holding UK PLC",
+      "predicate": "LOCATED_IN",
+      "object": "Sweden",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar Automotive Holding UK PLC",
+      "predicate": "LISTED_ON",
+      "object": "Nasdaq: PSNY",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar Automotive Holding UK PLC",
+      "predicate": "REPORTED_FINANCIAL_RESULTS_FOR",
+      "object": "nine months ended September 30, 2023",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Revenue",
+      "predicate": "HAS_VALUE",
+      "object": "1,844.4 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Cost of sales",
+      "predicate": "HAS_VALUE",
+      "object": "(1,823.2) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Gross profit",
+      "predicate": "HAS_VALUE",
+      "object": "21.2 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Gross margin (%)",
+      "predicate": "HAS_VALUE",
+      "object": "1.1",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Selling, general and administrative expense",
+      "predicate": "HAS_VALUE",
+      "object": "(684.9) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Research and development expense",
+      "predicate": "HAS_VALUE",
+      "object": "(136.2) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Other operating income (expense), net",
+      "predicate": "HAS_VALUE",
+      "object": "64.9 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Operating loss",
+      "predicate": "HAS_VALUE",
+      "object": "(735.0) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Adjusted operating loss",
+      "predicate": "HAS_VALUE",
+      "object": "(735.0) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Revenue",
+      "predicate": "HAS_VALUE",
+      "object": "613.2 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Cost of sales",
+      "predicate": "HAS_VALUE",
+      "object": "(609.6) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Gross profit",
+      "predicate": "HAS_VALUE",
+      "object": "3.6 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Gross margin (%)",
+      "predicate": "HAS_VALUE",
+      "object": "0.6",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Selling, general and administrative expense",
+      "predicate": "HAS_VALUE",
+      "object": "(236.2) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Research and development expense",
+      "predicate": "HAS_VALUE",
+      "object": "(54.9) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Other operating income (expense), net",
+      "predicate": "HAS_VALUE",
+      "object": "26.3 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Operating loss",
+      "predicate": "HAS_VALUE",
+      "object": "(261.2) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Adjusted operating loss",
+      "predicate": "HAS_VALUE",
+      "object": "(261.2) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Beginning cash",
+      "predicate": "HAS_VALUE",
+      "object": "973.9 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Operating cash flow",
+      "predicate": "HAS_VALUE",
+      "object": "(1,334.8) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Investing cash flow",
+      "predicate": "HAS_VALUE",
+      "object": "(189.4) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Financing cash flow",
+      "predicate": "HAS_VALUE",
+      "object": "1,545.3 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Ending cash",
+      "predicate": "HAS_VALUE",
+      "object": "951.1 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Global volumes",
+      "predicate": "HAS_VALUE",
+      "object": "41,817",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Markets",
+      "predicate": "HAS_VALUE",
+      "object": "27",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Locations",
+      "predicate": "HAS_VALUE",
+      "object": "157",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Service points",
+      "predicate": "HAS_VALUE",
+      "object": "1,135",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar Automotive Holding UK PLC",
+      "predicate": "EXPECTED_TO_DELIVER_VEHICLES",
+      "object": "60,000",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "FOUNDED_IN",
+      "object": "2017",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "LOCATED_IN",
+      "object": "Vietnam",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "HAS_REVENUE",
+      "object": "US$511.6 million",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "DELIVERED_VEHICLES",
+      "object": "21,912",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "HAS_GROSS_LOSS",
+      "object": "VND2,957,886 million",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "HAS_NET_LOSS",
+      "object": "VND13,251,944 million",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "HAS_GROSS_MARGIN",
+      "object": "-24.0%",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "HAS_YEAR_OVER_YEAR_INCREASE",
+      "object": "115%",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "predicate": "HAS_YEAR_OVER_YEAR_REVENUE_INCREASE",
+      "object": "49.3%",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "Madam Thuy Le",
+      "predicate": "HAS_POSITION",
+      "object": "Chairwoman of VinFast",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "Ms. Lan Anh Nguyen",
+      "predicate": "HAS_POSITION",
+      "object": "Chief Financial Officer of VinFast",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "predicate": "HAS_DELIVERY_TARGET",
+      "object": "80,000 Vehicles",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "predicate": "HAS_FUNDING_COMMITMENT",
+      "object": "$3.5 Billion",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "predicate": "HAS_MARKET_LEADERSHIP",
+      "object": "Vietnam",
+      "source_doc": "doc_13"
+    }
+  ],
+  "stats": {
+    "total_tokens": 8700,
+    "prompt_tokens": 5477,
+    "completion_tokens": 3223,
+    "elapsed_seconds": 43.95316529995762,
+    "documents_processed": 5
+  }
+}
